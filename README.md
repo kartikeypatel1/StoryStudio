@@ -145,4 +145,4 @@ User Input (vibe keywords + genre + tone)
 
 ---
 
-*Made with coffee and a lot of AI.*
+
